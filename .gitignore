@@ -1,0 +1,19 @@
+# Environment files (contain credentials)
+*.env
+hadoop.env
+hadoop-hive.env
+
+# SSH Keys
+*.pem
+*.key
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
